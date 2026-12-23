@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mauritius Fuel Cost Calculator – Estimate Road Trip Petrol</title>
+    <meta name="description" content="Planning to drive in Mauritius? Calculate your exact trip fuel cost in MUR based on route distance, car consumption, and local petrol prices in seconds.">
+    <link rel="stylesheet" href="/articles.css?v=2">
+<link rel="icon" type="image/x-icon" href="/image/favicon.ico">
+ <link rel="canonical" href="https://portlouiscars.site/port-louis-guide" />
+<link rel="icon" type="image/png" sizes="32x32" href="/image/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/image/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/image/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/image/android-chrome-192x192.png">
+     <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://portlouiscars.site",
+  "url": "https://portlouiscars.site/fuel-calculator",
+  "name": "Mauritius Fuel Cost Calculator – Estimate Road Trip Petrol",
+  "description": "Planning to drive in Mauritius? Calculate your exact trip fuel cost in MUR based on route distance, car consumption, and local petrol prices in seconds.",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://portlouiscars.site",
+    "url": "https://portlouiscars.site/",
+    "name": "PortLouis Ride"
+  },
+  "mainEntity": {
+    "@type": "WebApplication",
+    "@id": "https://portlouiscars.site",
+    "name": "Mauritius Fuel Cost Calculator",
+    "description": "Free online road trip fuel cost calculator for Mauritius. Estimate petrol (Mogas) and diesel (Gasoil) expenses in Mauritian Rupees (MUR) and EUR based on route distance and vehicle consumption.",
+    "url": "https://portlouiscars.site/fuel-calculator",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "All",
+    "browserRequirements": "Requires JavaScript",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "featureList": [
+      "Calculate trip fuel expenses in Mauritian Rupees (MUR) and EUR",
+      "Estimate petrol (Mogas) and diesel (Gasoil) costs",
+      "Pre-calculated distances for popular Mauritius driving routes"
+    ]
+  }
+}
+</script>
+
+
+  
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navigation -->
+<!-- Navigation -->
+<nav class="site-nav">
+    <div class="nav-container">
+        <a href="/" class="logo-text">PortLouis<span>Ride</span></a>
+        
+        <!-- Десктопное меню -->
+        <div class="nav-links">
+            <a href="/fuel-calculator" class="hover:text-emerald-600">Fuel calculator</a>
+            <a href="/about-port-louis-ride" class="hover:text-emerald-600">About PortLouisRide</a>
+            <a href="#why-yaris">Why Rent a Car?</a>
+            <a href="/blog" class="active">Blog</a>
+        </div>
+
+        <!-- Кнопка бургера -->
+        <button id="burgerBtn" class="burger-btn" aria-label="Open menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+
+    <!-- Мобильное меню (оставляем только один блок с id="mobileMenu") -->
+    <div id="mobileMenu" class="mobile-menu hidden md:hidden bg-white border-t border-gray-100 px-6 py-4 space-y-3 font-medium text-gray-600">
+        <a href="/fuel-calculator" class="block hover:text-emerald-600">Fuel calculator</a>
+        <a href="/about-port-louis-ride" class="block hover:text-emerald-600">About PortLouisRide</a>
+        <a href="#why-yaris" class="block">Why Rent a Car?</a>
+        <a href="/blog" class="block active">Blog</a>
+    </div>
+</nav>
+
+<main>
+    <section class="article-hero">
+        <h1>Mauritius Fuel Cost Calculator</h1>
+        <div class="article-meta">
+        </div>
+    </section>
+
+    <article class="article-container">
+      
+        <p>Exploring Mauritius by car is the easiest way to see the island on your own schedule—whether you are driving straight from SSR Airport to your beach resort, chasing waterfalls in the south, or winding up to the mountain viewpoints of Black River Gorges.</p><p> Use our free fuel calculator below to work out how much petrol your itinerary will actually cost. Just enter your route distance, your vehicle’s fuel efficiency, and the current local pump price.</p>
+  <div id="mu-fuel-calc" style="max-width: 520px; margin: 24px auto; padding: 20px; border: 1px solid #e0e6ed; border-radius: 12px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f9fbfd;">
+  <h3 style="margin-top: 0; color: #1a202c;">Mauritius Fuel Cost Calculator</h3>
+  
+  <!-- Выбор маршрута -->
+  <label style="display:block; margin-bottom: 12px;">
+    <span style="font-size: 14px; color: #4a5568;">Trip Route:</span>
+    <select id="mu-route" style="width: 100%; padding: 8px; margin-top: 4px; border-radius: 6px; border: 1px solid #cbd5e0;">
+      <option value="150">Airport (SSR) ↔ Grand Baie (Round trip, ~150 km)</option>
+      <option value="120">South Coast: Le Morne & Chamarel (~120 km)</option>
+      <option value="600" selected>7-Day Island Road Trip (~600 km)</option>
+      <option value="custom">Enter custom distance (km)...</option>
+    </select>
+  </label>
+
+  <!-- Поле ручного ввода километров (появляется при выборе custom) -->
+  <label id="mu-custom-km-wrap" style="display:none; margin-bottom: 12px;">
+    <span style="font-size: 14px; color: #4a5568;">Your Distance (km):</span>
+    <input type="number" id="mu-km" value="300" min="1" style="width: 100%; padding: 8px; margin-top: 4px; border-radius: 6px; border: 1px solid #cbd5e0; box-sizing: border-box;">
+  </label>
+
+  <!-- Выбор класса машины + Отдельное поле расхода всегда на виду -->
+  <div style="display: flex; gap: 10px; margin-bottom: 12px;">
+    <label style="flex: 2;">
+      <span style="font-size: 14px; color: #4a5568;">Car Type:</span>
+      <select id="mu-car" style="width: 100%; padding: 8px; margin-top: 4px; border-radius: 6px; border: 1px solid #cbd5e0;">
+        <option value="5.5">Mini (Kia Picanto, Suzuki Alto)</option>
+        <option value="6.2" selected>Compact (Toyota Yaris, Suzuki Swift)</option>
+        <option value="7.2">Sedan (Toyota Corolla, Honda City)</option>
+        <option value="8.5">Compact SUV (Hyundai Creta, Vitara)</option>
+        <option value="9.5">7-Seater (Toyota Avanza, Ertiga)</option>
+        <option value="11.0">Large SUV / Pickup (Fortuner, Hilux)</option>
+      </select>
+    </label>
+
+    <label style="flex: 1;">
+      <span style="font-size: 14px; color: #4a5568;">L/100km:</span>
+      <input type="number" step="0.1" id="mu-consumption" value="6.2" min="1" style="width: 100%; padding: 8px; margin-top: 4px; border-radius: 6px; border: 1px solid #cbd5e0; box-sizing: border-box;">
+    </label>
+  </div>
+
+  <!-- Тип топлива, цена за литр и валюта -->
+  <div style="display: flex; gap: 10px; margin-bottom: 16px;">
+    <label style="flex: 1;">
+      <span style="font-size: 14px; color: #4a5568;">Fuel Type:</span>
+      <select id="mu-fuel-type" style="width: 100%; padding: 8px; margin-top: 4px; border-radius: 6px; border: 1px solid #cbd5e0;">
+        <option value="petrol">Petrol</option>
+        <option value="diesel">Diesel</option>
+      </select>
+    </label>
+
+    <label style="flex: 1;">
+      <span style="font-size: 14px; color: #4a5568;">Price (MUR/L):</span>
+      <input type="number" step="0.05" id="mu-price" value="66.20" style="width: 100%; padding: 8px; margin-top: 4px; border-radius: 6px; border: 1px solid #cbd5e0; box-sizing: border-box;">
+    </label>
+
+    <label style="flex: 1;">
+      <span style="font-size: 14px; color: #4a5568;">Currency:</span>
+      <select id="mu-currency" style="width: 100%; padding: 8px; margin-top: 4px; border-radius: 6px; border: 1px solid #cbd5e0;">
+        <option value="USD">USD ($)</option>
+        <option value="EUR">EUR (€)</option>
+        <option value="GBP">GBP (£)</option>
+      </select>
+    </label>
+  </div>
+
+  <!-- Итоговый блок расчёта -->
+  <div style="background: #edf2f7; padding: 15px; border-radius: 8px; text-align: center; margin-bottom: 16px;">
+    <div style="font-size: 13px; color: #4a5568;">Estimated fuel needed: <strong id="res-liters">37.2 L</strong></div>
+    <div style="font-size: 22px; font-weight: bold; color: #2b6cb0; margin: 6px 0;">
+      <span id="res-mur">2,463 MUR</span> ≈ <span id="res-converted">$53</span>
+    </div>
+    <div id="mu-rate-info" style="font-size: 11px; color: #718096;">Exchange rates updated: loading...</div>
+  </div>
+
+  <!-- Кнопка перехода к витрине авто на сайте -->
+  <a href="/" style="display: block; text-align: center; background: #059669; color: #fff; text-decoration: none; padding: 12px; border-radius: 8px; font-weight: bold;">
+    Find Fuel-Efficient Rental Cars in Mauritius →
+  </a>
+</div>
+
+<script>
+(function() {
+  let fuelData = {
+    updated_at: "default",
+    fuel_prices_mur: { petrol: 77.70, diesel: 78.35 },
+    rates: { MUR_to_USD: 0.021, MUR_to_EUR: 0.020, MUR_to_GBP: 0.017 }
+  };
+
+  const elRoute = document.getElementById('mu-route');
+  const elCustomWrap = document.getElementById('mu-custom-km-wrap');
+  const elKm = document.getElementById('mu-km');
+
+  const elCar = document.getElementById('mu-car');
+  const elConsumption = document.getElementById('mu-consumption');
+
+  const elFuelType = document.getElementById('mu-fuel-type');
+  const elPrice = document.getElementById('mu-price');
+  const elCurrency = document.getElementById('mu-currency');
+
+  function calculate() {
+    const km = elRoute.value === 'custom' ? (parseFloat(elKm.value) || 0) : parseFloat(elRoute.value);
+    const consumption = parseFloat(elConsumption.value) || 0;
+    const pricePerLiter = parseFloat(elPrice.value) || 0;
+    const currency = elCurrency.value;
+
+    const liters = (km / 100) * consumption;
+    const totalMur = liters * pricePerLiter;
+
+    let rate = 1;
+    let symbol = '$';
+    if (currency === 'USD') { rate = fuelData.rates.MUR_to_USD; symbol = '$'; }
+    if (currency === 'EUR') { rate = fuelData.rates.MUR_to_EUR; symbol = '€'; }
+    if (currency === 'GBP') { rate = fuelData.rates.MUR_to_GBP; symbol = '£'; }
+
+    const converted = totalMur * rate;
+
+    document.getElementById('res-liters').innerText = liters.toFixed(1) + ' L';
+    document.getElementById('res-mur').innerText = Math.round(totalMur).toLocaleString('en-US') + ' MUR';
+    document.getElementById('res-converted').innerText = symbol + Math.round(converted).toLocaleString('en-US');
+  }
+
+  elRoute.addEventListener('change', () => {
+    elCustomWrap.style.display = elRoute.value === 'custom' ? 'block' : 'none';
+    calculate();
+  });
+
+  // При смене машины подставляем её расход в отдельное окошко и пересчитываем
+  elCar.addEventListener('change', () => {
+    elConsumption.value = elCar.value;
+    calculate();
+  });
+
+  elFuelType.addEventListener('change', () => {
+    elPrice.value = fuelData.fuel_prices_mur[elFuelType.value];
+    calculate();
+  });
+
+  [elKm, elConsumption, elPrice, elCurrency].forEach(el => el.addEventListener('input', calculate));
+
+  fetch('/mauritius_fuel.json?v=' + Date.now())
+    .then(r => r.json())
+    .then(data => {
+      fuelData = data;
+      elPrice.value = fuelData.fuel_prices_mur[elFuelType.value];
+      document.getElementById('mu-rate-info').innerText = `Rates updated: ${data.updated_at}`;
+      calculate();
+    })
+    .catch(() => {
+      document.getElementById('mu-rate-info').innerText = 'Using standard exchange rates';
+      calculate();
+    });
+})();
+</script>
+
+        <h2>1.  Popular Mauritius Driving Routes & Distances</h2>
+     <p>   Not sure how many kilometers to plug into the calculator? Here are approximate one-way driving distances between the island’s main hubs and top sights to help you estimate your daily mileage:</p>
+        <ul>
+            <li><strong>SSR Airport to Grand Baie (North): </strong> ~65 km (1 hr 15 min)</li>
+            <li><strong>SSR Airport to Flic en Flac (West): </strong> ~45 km (55 min)</li>
+            <li><strong>SSR Airport to Le Morne (Southwest):  </strong>~55 km (1 hr 10 min)</li>
+                  <li><strong>Grand Baie to Chamarel Seven Coloured Earth:   </strong>~80 km (1 hr 40 min)</li>
+                  <li><strong>Port Louis to Belle Mare (East Coast):   </strong> ~45 km (1 hr)</li>
+               </ul>
+<p>Tip: Remember to double the distance if you are planning a round trip back to your hotel on the same day.</p>
+       
+        <h2>2. Essential Tips for Fuel & Driving in Mauritius</h2>
+        <ul>
+            <li><strong>Government-Regulated Fuel Prices:  </strong>Unlike in Europe or North America, fuel prices in Mauritius are strictly fixed nationwide by the government. You will pay the exact same price per liter at the airport, in downtown Port Louis, or in a remote southern village—so there is no need to waste holiday time hunting for cheaper gas stations.</li>
+            <li><strong>Full-Service Stations Only: </strong>  Almost every petrol station on the island (including TotalEnergies, Engen, Shell, and IndianOil) is full-service. Stay inside your car, tell the attendant how much fuel you want in Rupees (for example, "1,500 rupees, please") or ask for a "Full tank", and they will take care of everything.</li>
+            <li><strong>Cash vs. Card at the Pump: </strong> Major stations along the M1 and M2 highways and in tourist hubs like Grand Baie or Tamarin accept Visa and Mastercard. However, card terminals can occasionally lose signal in rural areas, so keeping 1,000–2,000 MUR in cash in the glovebox is always a smart backup.</li>
+            <li><strong>Choose a Compact Car for Mountain Roads: </strong> While coastal roads are mostly flat, driving inland toward Plaine Champagne, Chamarel, or Grand Bassin involves steep climbs. A compact hatchback (like a Toyota Yaris, Kia Picanto, or Suzuki Swift) averages <strong>5.5–6.5 L/100 km</strong>, whereas a larger SUV can easily burn<strong> 9–11 L/100 km</strong> on winding hills.</li>
+                    </ul>
+      
+    </article>
+
+    <!-- CTA section -->
+    <section class="cta-section">
+        <div class="cta-container">
+            <h2 class="cta-title">Want to Keep Your Fuel Costs Low?</h2>
+            <p class="cta-text">Book a fuel-efficient compact car or hybrid with zero deposit and transparent local pricing.</p>
+            <a href="/" class="cta-btn">Find Fuel-Efficient Cars </a>
+        </div>
+    </section>
+
+
+
+
+    <!-- footer -->
+    <footer class="site-footer">
+
+        <nav>
+             
+        <div class="nav-links-footer">
+                        <a href="/privacy-policy" class="hover:text-emerald-600">Privacy policy</a>
+          </div>
+
+          </nav>
+        <p>© 2026 PortLouisRide. All rights reserved.</p>
+        <p class="footer-sub">Independent car rental guide for Mauritius. We help travelers compare local agencies, driving tips, and transparent pricing. Disclosure: We may earn a small commission if you book through our partner links, at no extra cost to you.</p>
+    </footer>
+<script>
+document.getElementById('burgerBtn').addEventListener('click', function() {
+    document.getElementById('mobileMenu').classList.toggle('active');
+});
+</script>
+</main>
+</body>
+</html>

@@ -1,0 +1,21 @@
+# PortLouisRide
+
+> Independent car rental guide, interactive trip cost calculator, and comparison platform in Port Louis and across Mauritius. Compare verified local car rental agencies offering compact cars (Toyota Yaris, Suzuki Swift, Kia Picanto) and SUVs with no credit card required, low or zero deposits, and transparent pricing.
+
+## Key Features & Booking Terms
+- **Payment Flexibility:** Reserve online with a 15–20% advance payment; pay the balance upon pickup via cash or debit card (no credit card holds required).
+- **Vehicle Selection:** Book specific models by real photos with guaranteed automatic transmission, including fuel-efficient hatchbacks and SUVs.
+- **Delivery & Pickup:** Meet a representative at SSR Airport arrivals or get the car delivered directly to your hotel in Port Louis or coastal areas.
+- **Rental Options:** Daily, weekly, and discounted monthly rates for tourists, expats, and remote workers.
+
+## Interactive Tools
+- [Mauritius Fuel Cost Calculator](https://portlouiscars.site/fuel-calculator): Estimate petrol/diesel expenses in MUR, USD, EUR, or GBP based on route distance, car class consumption, and regulated local fuel prices (~66.20 MUR/L). Includes popular island distances and refueling tips.
+
+## Main Pages & Travel Guides
+- [Local Car Rental in Mauritius](https://portlouiscars.site/): Compare local agencies, prices, and cars available with no credit card and low deposits.
+- [Driving in Mauritius Guide](https://portlouiscars.site): 2026 rules, left-hand traffic tips, speed limits (40/80/110 km/h), roundabouts, Port Louis parking, and required documents.
+- [Rental Car vs Taxi in Mauritius](https://portlouiscars.site): Cost breakdown and comparison (~€30–€40/day for a rental car vs €15–€25 per taxi ride).
+- [Staying Connected in Mauritius: SIM Cards & eSIM Guide](https://portlouiscars.site/sim-cards-mauritius): 2026 guide comparing local tourist SIM cards at SSR Airport (my.t, Emtel, Chili) vs travel eSIMs (Airalo, Holafly, Yesim), pricing, and registration requirements.
+
+## Contact
+- Website: https://portlouiscars.site/

@@ -1,0 +1,27 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "PortLouisRide",
+    "identifier": "portlouiscars.site"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:portlouiscars.site:knowledge:llms-txt",
+      "displayName": "PortLouisRide Knowledge Index",
+      "type": "text/markdown",
+      "url": "https://portlouiscars.site",
+      "description": "Comprehensive index of local car rental services (no credit card, cash options), an interactive Mauritius fuel cost calculator, driving rules, and tourist connectivity guides (SIM cards & eSIM).",
+      "representativeQueries": [
+        "car rental Mauritius no credit card",
+        "rent a car Port Louis cash payment",
+        "cheap car hire Mauritius low deposit",
+        "Mauritius fuel cost calculator",
+        "petrol prices and road trip fuel estimator Mauritius",
+        "driving guide and rules Mauritius",
+        "rental car vs taxi Mauritius",
+        "buy tourist SIM card Mauritius SSR airport",
+        "best eSIM for Mauritius my.t Emtel"
+      ]
+    }
+  ]
+}

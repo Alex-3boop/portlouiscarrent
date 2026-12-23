@@ -1,0 +1,545 @@
+/* articles.css - Единый стиль для всех статей */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
+    line-height: 1.7;
+    color: #2c3e50;
+    background: #f8f9fa;
+}
+
+/* Шапка */
+.header {
+    background: #fff;
+    border-bottom: 1px solid #e1e4e8;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0d9488;
+    text-decoration: none;
+}
+
+.nav a {
+    color: #555;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 15px;
+    transition: color 0.2s;
+}
+
+.nav a:hover {
+    color: #0d9488;
+}
+
+/* Hero статьи */
+.article-hero {
+    background: linear-gradient(135deg, #0d9488 0%, #14b8a6 100%);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.article-hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.article-meta {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.article-meta span {
+    margin: 0 10px;
+}
+
+/* Основной контент */
+.article-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    padding: 50px;
+}
+
+.article-container h2 {
+    font-size: 28px;
+    color: #1a1a1a;
+    margin: 40px 0 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #0d9488;
+}
+
+.article-container h3 {
+    font-size: 22px;
+    color: #333;
+    margin: 30px 0 15px;
+}
+
+.article-container p {
+    margin-bottom: 18px;
+    font-size: 17px;
+    color: #444;
+}
+
+.article-container ul, .article-container ol {
+    margin: 20px 0;
+    padding-left: 30px;
+}
+
+.article-container li {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.article-container strong {
+    color: #1a1a1a;
+}
+
+/* Таблицы */
+.article-container table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    font-size: 15px;
+}
+
+.article-container th {
+    background: #0d9488;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+.article-container td {
+    padding: 12px;
+    border-bottom: 1px solid #e1e4e8;
+}
+
+.article-container tr:hover {
+    background: #f8f9fa;
+}
+
+/* Блоки с советами */
+.tip-box {
+    background: #f0fdfa;
+    border-left: 4px solid #0d9488;
+    padding: 20px;
+    margin: 25px 0;
+    border-radius: 4px;
+}
+
+.tip-box strong {
+    color: #0d9488;
+}
+
+/* Кнопка "Читать далее" */
+.read-more {
+    display: inline-block;
+    background: #0d9488;
+    color: white;
+    padding: 12px 28px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 20px;
+    transition: background 0.2s;
+}
+
+.read-more:hover {
+    background: #0f766e;
+}
+
+/* footer */
+.footer {
+    background: #1a1a1a;
+    color: #aaa;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 60px;
+    font-size: 14px;
+}
+
+.footer a {
+    color: #0d9488;
+    text-decoration: none;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .article-hero h1 {
+        font-size: 28px;
+    }
+    .article-container {
+        padding: 25px;
+    }
+    .article-container h2 {
+        font-size: 22px;
+    }
+}
+
+.article-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* =========================================
+   СТИЛИ ДЛЯ CTA И ФУТЕРА
+   ========================================= */
+
+/* CTA Секция */
+.cta-section {
+    background-color: #f3f4f6; /* Светло-серый фон */
+    padding: 4rem 1.5rem; /* Отступы сверху/снизу и по бокам */
+}
+.cta-container {
+    max-width: 56rem;
+    margin: 0 auto;
+    text-align: center;
+}
+.cta-title {
+    font-size: 1.875rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #1f2937;
+}
+.cta-text {
+    font-size: 1.125rem;
+    color: #4b5563;
+    margin-bottom: 2rem;
+}
+.cta-btn {
+    display: inline-block;
+    background-color: #059669; /* Изумрудный */
+    color: #ffffff;
+    font-weight: 700;
+    padding: 0.75rem 2rem; /* Вот те самые отступы, которых не хватало! */
+    border-radius: 9999px; /* Круглые края */
+    text-decoration: none;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.2s;
+}
+.cta-btn:hover {
+    background-color: #047857;
+}
+
+/* Футер */
+.site-footer {
+    background-color: #111827; /* Темный фон */
+    color: #9ca3af; /* Серый текст */
+    padding: 2.5rem 0;
+    text-align: center;
+}
+.site-footer p {
+    margin: 0;
+}
+.site-footer .footer-sub {
+    font-size: 0.875rem;
+    margin-top: 0.5rem;
+}
+
+/* =========================================
+   СТИЛИ ДЛЯ НАВИГАЦИИ (Замена Tailwind)
+   ========================================= */
+
+.site-nav {
+    background-color: #ffffff;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-text {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #059669;
+    letter-spacing: -0.025em;
+    text-decoration: none;
+}
+.logo-text span {
+    color: #1f2937;
+}
+
+.nav-links {
+    display: none;
+    gap: 1.5rem;
+    font-weight: 500;
+    color: #4b5563;
+}
+.nav-links a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.2s;
+}
+.nav-links a:hover {
+    color: #059669;
+}
+.nav-links a.active {
+    color: #059669;
+    font-weight: 700;
+}
+.nav-links a.active:hover {
+    text-decoration: underline;
+}
+
+.burger-btn {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+.burger-btn span {
+    display: block;
+    width: 1.5rem;
+    height: 2px;
+    background-color: #1f2937;
+    margin-bottom: 6px;
+    transition: all 0.2s;
+}
+.burger-btn span:last-child {
+    margin-bottom: 0;
+}
+
+.mobile-menu {
+    display: none;
+    background-color: #ffffff;
+    border-top: 1px solid #f3f4f6;
+    padding: 1rem 1.5rem;
+    flex-direction: column;
+    gap: 0.75rem;
+    font-weight: 500;
+    color: #4b5563;
+}
+.mobile-menu.active {
+    display: flex;
+    
+}
+.mobile-menu a {
+    text-decoration: none;
+    color: inherit;
+    padding: 0.5rem 0;
+}
+.mobile-menu a.active {
+    color: #059669;
+    font-weight: 700;
+}
+
+@media (min-width: 768px) {
+    .nav-links {
+        display: flex;
+    }
+    .burger-btn {
+        display: none;
+    }
+    .mobile-menu {
+        display: none !important;
+    }
+}
+
+/* =========================================
+   СТИЛИ ДЛЯ СТРАНИЦЫ БЛОГА (Карточки)
+   ========================================= */
+
+/* Контейнер для сетки карточек */
+.blog-grid-section {
+    padding: 4rem 1.5rem;
+    background-color: #f9fafb; /* Светлый фон */
+}
+
+.blog-grid {
+    max-width: 72rem;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr; /* 1 колонка на мобилках */
+    gap: 2rem;
+}
+
+/* Сама карточка */
+.blog-card {
+    background-color: #ffffff;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.2s, transform 0.2s;
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-card:hover {
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px); /* Легкий подъем при наведении */
+}
+
+/* Контейнер для картинки */
+.blog-card-img {
+    height: 12rem;
+    background-color: #e5e7eb;
+    position: relative;
+}
+
+/* Сама картинка */
+.card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Чтобы картинка заполняла блок без искажений */
+    position: absolute;
+    top: 0;
+    left: 0;
+    object-position: center 20%;
+}
+
+/* Текстовый контент */
+.blog-card-content {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.blog-card-content h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    color: #1f2937;
+    border-bottom: none; /* Убираем полоску от старых стилей */
+    padding-bottom: 0;
+    margin-top: 0;
+    line-height: 1.3;
+}
+
+.blog-card-content p {
+    color: #4b5563;
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+    flex-grow: 1; /* Чтобы кнопка всегда была внизу */
+}
+
+/* Кнопка внутри карточки */
+.btn-card {
+    display: inline-block;
+    background-color: #059669;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    transition: background-color 0.2s;
+    text-align: center;
+    align-self: flex-start;
+}
+
+.btn-card:hover {
+    background-color: #047857;
+}
+
+/* Адаптивность: планшеты и компы */
+@media (min-width: 768px) {
+    .blog-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 колонки */
+    }
+}
+
+@media (min-width: 1024px) {
+    .blog-grid {
+        grid-template-columns: repeat(3, 1fr); /* 3 колонки */
+    }
+}
+
+/* =========================================
+   СТИЛИ ДЛЯ ШАПКИ БЛОГА (Hero)
+   ========================================= */
+
+.blog-hero {
+    background-color: #0d9488; /* Изумрудный фон */
+    color: #ffffff;
+    padding: 5rem 1.5rem; /* Отступы сверху/снизу и по бокам */
+    text-align: center; /* Центрируем текст */
+}
+
+.blog-hero-container {
+    max-width: 56rem;
+    margin: 0 auto; /* Центрируем сам контейнер */
+}
+
+.blog-hero h1 {
+    font-size: 2.25rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.blog-hero p {
+    font-size: 1.125rem;
+    color: #d1fae5; /* Светло-зеленый текст */
+    max-width: 42rem;
+    margin: 0 auto;
+}
+
+/* Для компьютеров делаем заголовок чуть больше */
+@media (min-width: 768px) {
+    .blog-hero h1 {
+        font-size: 3rem;
+    }
+}
+
+.nav-links-footer {
+   
+    gap: 1.5rem;
+    font-weight: 500;
+    color: #4b5563;
+    margin-left: 80px;
+    display: flex;
+    font-weight: 600;
+}
+.nav-links-footer a {
+    text-decoration: none;
+    color: white;
+    transition: color 0.2s;
+}
+.nav-links-footer a:hover {
+    color: #059669;
+}
+.nav-links-footer a.active {
+    color: #059669;
+    font-weight: 700;
+}
